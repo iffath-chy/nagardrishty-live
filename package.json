@@ -1,0 +1,12 @@
+{
+  "name": "nagardrishty-ai",
+  "version": "1.0.0",
+  "private": true,
+  "description": "NagarDrishty AI - civic issue reporting platform (frontend + backend). Convenience scripts only; no extra dependencies.",
+  "scripts": {
+    "install:all": "npm --prefix backend install && npm --prefix frontend install",
+    "dev:backend": "npm --prefix backend run dev",
+    "dev:frontend": "npm --prefix frontend run dev",
+    "build:frontend": "npm --prefix frontend run build"
+  }
+}
